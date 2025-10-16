@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,100..900;1,100..900&display=swap');
+html{
+	scroll-behavior: smooth;
+}
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing:border-box;
+}
+/*Navigator bar */
+.keys {
+	position:absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	padding: 20px 80px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	color: white;
+	z-index: 10;
+}
+.keys .gk{
+	font-family: "Poppins", sans-serif;
+	font-size:1.6rem;
+}
+.keys nav a {
+	color: white;
+	text-decoration: none;
+	margin-left: 20px;
+	font-weight: 500;
+}
+
+
+.keys nav .btn{
+	border: 1px solid white;
+	padding: 8px 16px;
+	border-radius: 4px;
+}
+
+.magic{
+	height: 100vh;
+	background-image: linear-gradient(
+		rgba(0, 0, 0, 0.4),
+		rgba(0, 0, 0, 0.8)
+	),
+	url(content/image.jpg);
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	color: white;
+	padding: 0 20px;
+}
+.stylesheet h1{
+	font-size: 3rem;
+	font-weight: 700;
+}
+.stylesheet p{
+	margin-top: 15px;
+	font-size: 1.2rem;
+	opacity: 0.9;
+}
+.netlifyapp{
+	display: inline-block;
+	margin-top: 25px;
+	padding: 12px 24px;
+	background-color: #3fb950;
+	color: white;
+	text-decoration: none;
+	border-radius: 6px;
+	font-weight: 600;
+}
+/*PROMOTE PART*/	
+ .promote-part{
+ 	padding:200px 100px;
+
+ }
+.pr-intro{
+	font-size: 25px;
+}
+.pr-dark-text{
+	font-weight: bold;
+}
+.pr-flex{
+	display: flex;
+	justify-content: space-between;
+}
+
+.pr-box{
+	width:20rem;
+}
+
+.pr-box p {
+	font-size: 20px;
+}
+.pr-box h2{
+	margin: 20px 0;
+}
+.razdel{
+	overflow: hidden;
+}
+.razdel img {
+	width: 100%;
+}
+.no-name{
+	padding: 200px 100px;
+	font-family:"Libre Franklin", sans-serif;
+	font-size: 25px;
+	text-align: center;
+	color: rgba(0, 0, 0, 0.5);
+
+}
+.no-name span{
+	font-weight: bold;
+	color: rgba(0, 0, 0, 1.0);
+}
+.menu{
+	padding: 200px 100px;
+}
+
+
+.menu br {
+	clear: both;
+}
+.menu1{
+	display: flex;
+	font-size: 20px;
+	color:rgba(0, 0, 0, 0.6);
+	gap: 50px;
+	align-items: center;
+}
+.menu1 span{
+	font-weight: bold;
+	color: rgba(0, 0, 0, 1.0);
+}
+.menu .menu1:first-child{
+	justify-content: left;
+}
+.menu .menu1:last-child{
+	justify-content: right;
+}
+.kaskad-kalla{
+	padding: 200px 100px;
+	font-family:"Libre Franklin", sans-serif;
+	font-size: 25px;
+	text-align: center;
+}
+.iphone-Xs{
+	display: flex;
+	justify-content: space-between;
+	padding: 0 70px;
+}
+.iphone-Xs a{
+	color: white;
+	background-color: green;
+	padding: 1.1rem 2.5rem;
+	text-decoration: none;
+
+}
+
+footer{
+	justify-content: space-between;
+	display: flex;
+	background-color:rgba(10, 14, 26, 1);
+	padding: 60px 50px;
+}
+ footer p{
+	margin: 20px 0;
+	color: white;
+}
+
+footer div:first-child p:first-child {
+	font-family: "Poppins", sans-serif;
+	font-size:1.6rem;
+}
